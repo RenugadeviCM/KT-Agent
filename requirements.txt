@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+pinecone-client
+langchain
+langchain-openai
+langchain-text-splitters
+tiktoken
+python-docx
+PyPDF2
+python-pptx
+openai-whisper
+pydub
